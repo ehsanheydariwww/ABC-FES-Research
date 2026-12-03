@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.exe
+.venv/
+venv/
+quick_demo/
+new_full_run/
+reproduced_*/
+generated/
+.DS_Store

@@ -1,0 +1,14 @@
+{
+  "runs": 30,
+  "cycles": 2000,
+  "colony_size": 20,
+  "seed_start": 100,
+  "tested": [
+    "Sphere",
+    "Rosenbrock",
+    "Rastrigin",
+    "Ackley",
+    "Griewank"
+  ],
+  "original_report": "Karaboga TR06 (2005)"
+}

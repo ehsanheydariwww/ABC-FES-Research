@@ -1,0 +1,50 @@
+{
+  "mode": "full",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "pandas": "2.2.3",
+  "matplotlib": "3.10.8",
+  "budget": 40000,
+  "runs_per_combination": 30,
+  "seeds": [
+    100,
+    129
+  ],
+  "main_problems": 30,
+  "classical_problems": 23,
+  "engineering_problems": 2,
+  "bridge_problems": 5,
+  "configurations": 12,
+  "main_runs": 10800,
+  "main_evaluations": 432000000,
+  "sensitivity_runs": 540,
+  "sensitivity_evaluations": 21600000,
+  "sensitivity_overlap_with_main": 60,
+  "population": 10,
+  "threads": 4,
+  "FES_alpha": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "scout_check": "at most one per cycle; exact budget; fixed onlooker probabilities",
+  "sal_windows": [
+    10,
+    25,
+    50
+  ],
+  "sal_deltas": [
+    0.0001,
+    0.001,
+    0.01
+  ],
+  "sensitivity_unique_runs": 480,
+  "sensitivity_duplicate_primary_records": 60,
+  "unique_runs_all_components": 12180,
+  "unique_evaluations_all_components": 487200000,
+  "primary_plus_iap_runs": 11700,
+  "primary_plus_iap_evaluations": 468000000
+}

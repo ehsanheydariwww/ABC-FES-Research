@@ -1,0 +1,43 @@
+{
+  "additional_runs": 900,
+  "additional_evaluations": 36000000,
+  "primary_runs": 10800,
+  "combined_runs": 11700,
+  "combined_evaluations": 468000000,
+  "wilcoxon_tests": 180,
+  "posthoc_tests": 78,
+  "friedman_chi2": 138.5526315789475,
+  "friedman_p": 1.17340048612972e-23,
+  "classical_mean_comparison_vs_iap": {
+    "ABC": {
+      "wins": 23,
+      "ties": 0,
+      "losses": 0
+    },
+    "FES-ABC-25": {
+      "wins": 23,
+      "ties": 0,
+      "losses": 0
+    },
+    "FES-ABC-50": {
+      "wins": 23,
+      "ties": 0,
+      "losses": 0
+    },
+    "FES-ABC-75": {
+      "wins": 23,
+      "ties": 0,
+      "losses": 0
+    },
+    "DIV-ABC": {
+      "wins": 23,
+      "ties": 0,
+      "losses": 0
+    },
+    "SAL-ABC": {
+      "wins": 23,
+      "ties": 0,
+      "losses": 0
+    }
+  }
+}
